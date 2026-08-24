@@ -1,0 +1,21 @@
+{
+  "world_name": "大衍界 · 清河与云梦山门",
+  "camera": {
+    "default_mode": "third_person",
+    "projection": "perspective",
+    "fov": 58,
+    "distance": 8.4,
+    "yaw_degrees": 40,
+    "pitch_degrees": 23,
+    "available_modes": ["third_person", "isometric"]
+  },
+  "zones": [
+    {"id": "qinghe", "name": "清河旧镇", "center": [-10, 0], "theme": "江南古镇"},
+    {"id": "sect", "name": "云梦剑宗", "center": [10, -8], "theme": "仙门山道"},
+    {"id": "fishing", "name": "渊边渔村", "center": [8, 10], "theme": "水岸渔家"},
+    {"id": "abyss", "name": "残剑古道", "center": [-10, 9], "theme": "幽蓝剑冢"}
+  ],
+  "player_spawn": [-7.5, 0.15, -0.8],
+  "enemy_spawns": [[3.5, 0.2, 7.0], [6.0, 0.2, 5.8], [9.2, 0.2, 6.8], [-6.8, 0.2, 8.8]],
+  "editor_presets": ["桃花树", "竹林", "石灯", "民居", "木桥", "怪物点", "剧情点"]
+}

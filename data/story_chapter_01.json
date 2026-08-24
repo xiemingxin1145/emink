@@ -1,0 +1,71 @@
+{
+  "id": "qinghe_after_rain",
+  "name": "第一章 · 雨后清河",
+  "summary": "沈惊鸿追查清河镇旧案，与阿棠初遇，剑冢第一次产生共鸣。",
+  "quests": [
+    {
+      "id": "meet_atang",
+      "title": "前往渊边渔村",
+      "description": "找到渔村少女阿棠，询问清河镇留下的旧物。",
+      "target": "su_wange",
+      "reward_exp": 35
+    },
+    {
+      "id": "defeat_shadows",
+      "title": "击退渊边邪影",
+      "description": "打败三只靠近渔村的噬渊邪影。",
+      "target": "enemy_shadow",
+      "count": 3,
+      "reward_exp": 90
+    },
+    {
+      "id": "report_yunzhao",
+      "title": "剑冢初鸣",
+      "description": "回到石桥，向谢云昭说明刚才的异象。",
+      "target": "xie_yunzhao",
+      "reward_exp": 60
+    },
+    {
+      "id": "seek_master",
+      "title": "山门旧事",
+      "description": "前往云梦剑宗，与觉明真人谈起清河镇之夜。",
+      "target": "jue_ming",
+      "reward_exp": 120
+    }
+  ],
+  "dialogues": {
+    "su_wange_intro": [
+      {"speaker": "阿棠", "portrait": "su_wange", "text": "你腰间那截红绳……我好像在哪里见过。奇怪，明明我们才第一次见。"},
+      {"speaker": "沈惊鸿", "portrait": "shen_jinghong", "text": "它是我父亲留下的。姑娘，你认得清河镇的人么？"},
+      {"speaker": "阿棠", "portrait": "su_wange", "text": "不认得。只是你一靠近，我心口那枚鱼坠就烫得厉害。"},
+      {"speaker": "旁白", "portrait": "", "text": "鱼形骨坠轻轻一颤，沈惊鸿掌心的靛青纹路，第一次清晰亮起。"},
+      {"speaker": "阿棠", "portrait": "su_wange", "text": "不好，渊边的东西过来了！沈公子，村里还有孩子。"}
+    ],
+    "su_wange_repeat": [
+      {"speaker": "阿棠", "portrait": "su_wange", "text": "别逞强。你每次拔剑的时候，我总觉得自己的影子轻了一点。"}
+    ],
+    "xie_intro": [
+      {"speaker": "谢云昭", "portrait": "xie_yunzhao", "text": "你又一个人跑到渊边。掌门问起来，我可不会再替你遮掩。"},
+      {"speaker": "沈惊鸿", "portrait": "shen_jinghong", "text": "师姐，我只想知道清河镇那一夜，到底是谁先动的手。"},
+      {"speaker": "谢云昭", "portrait": "xie_yunzhao", "text": "那就活着回来。你若死了，真相给谁听？"}
+    ],
+    "xie_report": [
+      {"speaker": "谢云昭", "portrait": "xie_yunzhao", "text": "你的眼睛……刚才有一道靛青纹路。惊鸿，你究竟瞒了我什么？"},
+      {"speaker": "沈惊鸿", "portrait": "shen_jinghong", "text": "我也想知道。但渔村那个姑娘，似乎与这股力量有关。"},
+      {"speaker": "谢云昭", "portrait": "xie_yunzhao", "text": "先回山门见掌门。执法堂已经开始盯着你了。"}
+    ],
+    "master_intro": [
+      {"speaker": "觉明真人", "portrait": "jue_ming", "text": "惊鸿，你又去了清河旧地？有些真相，知道得太早，未必是好事。"},
+      {"speaker": "沈惊鸿", "portrait": "shen_jinghong", "text": "弟子只问一句。当年清河镇，是不是死于魔灾？"},
+      {"speaker": "旁白", "portrait": "", "text": "觉明真人指间的拂尘微微一顿，袖中那枚清河木牌，硌得掌心生疼。"}
+    ],
+    "yan_intro": [
+      {"speaker": "燕无邪", "portrait": "yan_wuxie", "text": "正道的小剑仙，也敢一个人往魔渊边上跑？胆子不小。"},
+      {"speaker": "沈惊鸿", "portrait": "shen_jinghong", "text": "你的眼睛是红的，但你刚刚救了那个孩子。"},
+      {"speaker": "燕无邪", "portrait": "yan_wuxie", "text": "瞧，世上的事有时候比你们宗门编的故事复杂。"}
+    ],
+    "lu_intro": [
+      {"speaker": "陆知微", "portrait": "lu_zhiwei", "text": "沈师弟，执法堂最近在查剑冢异象。若你问心无愧，就别四处乱跑。"}
+    ]
+  }
+}

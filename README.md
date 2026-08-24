@@ -1,21 +1,54 @@
-# AI Lab
+# 剑仙传 · 真三维仙侠游戏工程
 
-A small repository reserved for AI-assisted development experiments.
+> 他体内封着能毁灭世界的剑，而唯一能压制它的人，是他这一生注定要亲手送走的人。
 
-This repository can be used for testing ideas, collecting prototypes, and organizing future mobile app or game experiments.
+这是基于 **Godot 4** 的原创三维仙侠 RPG 工程，面向 Android 和桌面设备。角色、地图、建筑和战斗都处于真实三维空间，默认采用可自由旋转的第三人称透视镜头，也支持切换至经典仙侠斜俯视视角。
 
-## Possible Directions
+## 已经包含
 
-- AI-assisted coding experiments
-- Mobile app prototypes
-- Game mechanic tests
-- Prompt engineering notes
-- Small utility scripts
+- 沈惊鸿真实 GLB 三维角色模型，包含待机、行走、挥剑三组动作。
+- 清河旧镇、云梦剑宗、渊边渔村、残剑古道四块可探索区域。
+- 可旋转的第三人称 3D 镜头，以及经典斜俯视镜头切换。
+- 手机虚拟摇杆、屏幕拖动旋转镜头、普通攻击和剑冢共鸣。
+- 阿棠、谢云昭、燕无邪、觉明真人、陆知微的剧情交互。
+- 剑魂消耗、噬心增长、敌人追击、战斗伤害和第一章任务链。
+- 六位主要角色立绘、地图布景工具、存档与可配置剧情数据。
+- 可离线运行的轻量网页试玩，以及可交互旋转的三维角色展示。
 
-## Project Status
+![游戏工程画面预览](游戏画面预览.png)
 
-Reserved / empty stage. More content will be added later.
+## 开始运行
 
-## Author
+使用 Godot 4.4 或更新版本导入项目根目录的 `project.godot`，等待资源导入完成后点击运行。Android 设备可以安装 Godot 安卓编辑器，直接导入同一个工程。
 
-Created by xiemingxin1145.
+| 操作 | 手机 | 电脑 |
+| --- | --- | --- |
+| 移动 | 左下角虚拟摇杆 | W、A、S、D |
+| 旋转 3D 镜头 | 拖动画面右侧 | 按住鼠标右键拖动 |
+| 切换视角 | 右上角“切换 3D 视角” | V |
+| 普通攻击 | “挥剑”按钮 | J 或空格 |
+| 剑冢共鸣 | “共鸣”按钮 | K |
+| 剧情交谈 | “交谈”按钮 | E |
+
+## 项目结构
+
+```text
+project.godot                    Godot 4 三维游戏入口
+scenes/Main.tscn                 主场景
+scripts/Main.gd                  第三人称镜头、剧情调度、战斗与交互
+scripts/PlayerController.gd      角色移动、GLB 动画与技能
+scripts/WorldBuilder.gd          三维场景、建筑和地图布景
+scripts/EnemyController.gd       敌人追击与受击
+scripts/GameUI.gd                安卓触控界面与剧情对话
+assets/models/shen_jinghong.glb  沈惊鸿真实三维角色与动作
+assets/portraits/                六位角色立绘
+data/                            人物、世界和第一章剧情配置
+addons/xianxia_builder/          Godot 仙侠制作器扩展
+web/Shen_Jinghong_3D_Viewer.html 三维模型交互展示
+web/剑仙传_立即试玩.html          离线轻量网页试玩
+tools/validate_project.py        工程与三维资产校验
+```
+
+## 当前边界
+
+项目已经具备可继续开发的真实三维工程骨架，但还不是商业级完整成品：除沈惊鸿外的 NPC 目前使用简化三维形体，完整章节、专业角色绑定、配音、剧情 CG 和正式 Android 安装包还需要后续制作。

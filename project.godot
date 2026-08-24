@@ -1,0 +1,39 @@
+; 剑仙传 · 真三维仙侠游戏工程
+; 使用 Godot 4.4 及以上版本打开，安卓设备推荐 Compatibility 渲染器。
+
+config_version=5
+
+[application]
+
+config/name="剑仙传 · 真三维仙侠游戏"
+config/description="Godot 4 真三维仙侠 RPG：第三人称自由镜头、GLB 角色、剧情战斗、地图布景和安卓触控。"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[autoload]
+
+GameState="*res://scripts/GameState.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/xianxia_builder/plugin.cfg")
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.071, 0.11, 0.153, 1)

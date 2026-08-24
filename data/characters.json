@@ -1,0 +1,52 @@
+{
+  "shen_jinghong": {
+    "name": "沈惊鸿",
+    "title": "云梦剑宗弟子",
+    "portrait": "res://assets/portraits/shen-jinghong.webp",
+    "model": "res://assets/models/shen_jinghong.glb",
+    "faction": "云梦剑宗",
+    "weapon": "惊鸿",
+    "description": "清河镇遗孤，体内封着九幽剑碎片。"
+  },
+  "su_wange": {
+    "name": "阿棠",
+    "true_name": "苏挽歌",
+    "title": "渔村少女 · 三生剑魂",
+    "portrait": "res://assets/portraits/su-wange.webp",
+    "faction": "渊边渔村",
+    "position": [7.5, 0.0, 9.4],
+    "color": "#698da8"
+  },
+  "xie_yunzhao": {
+    "name": "谢云昭",
+    "title": "云梦剑宗执法堂弟子",
+    "portrait": "res://assets/portraits/xie-yunzhao.webp",
+    "faction": "云梦剑宗",
+    "position": [-1.8, 0.0, -4.4],
+    "color": "#a9bdd2"
+  },
+  "yan_wuxie": {
+    "name": "燕无邪",
+    "title": "血影一脉少主",
+    "portrait": "res://assets/portraits/yan-wuxie.webp",
+    "faction": "魔渊裔",
+    "position": [-10.0, 0.0, 8.2],
+    "color": "#a94e54"
+  },
+  "jue_ming": {
+    "name": "觉明真人",
+    "title": "云梦剑宗掌门",
+    "portrait": "res://assets/portraits/jue-ming.webp",
+    "faction": "云梦剑宗",
+    "position": [10.0, 0.0, -8.2],
+    "color": "#a8afb5"
+  },
+  "lu_zhiwei": {
+    "name": "陆知微",
+    "title": "执法堂大弟子",
+    "portrait": "res://assets/portraits/lu-zhiwei.webp",
+    "faction": "云梦剑宗",
+    "position": [5.5, 0.0, -7.5],
+    "color": "#c09f65"
+  }
+}
